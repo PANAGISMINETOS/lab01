@@ -24,7 +24,7 @@ int main(void){
      print_array(a, 8);
     *((++pa)+5) = a[1]; //pa[7] = a[1];
      print_array(a, 8);
-    *(&a[5]-1) = *(--pa); // (int A[5] ={1,2,3,4,5};)
+    *(&a[5]-1) = *(--pa); // (a[4] = pa[1]
     print_array(a, 8);
     return 0;
 }

@@ -13,15 +13,15 @@ int main(void)
         //*(A + i) = 1;
     }
 
-    for (int i = 2;i< N;i++){
+    for (int i = 2;i < N;i++){
          if ( A[i] != 0){
-            for (int j= 2*i; j < N; j += i){
+            for (int j = (2*i); j < N; j += i){
                  A[j] = 0;
             }
          }
     }
     for (int i = 2;i< N;i++){
-        if (A[i] == 1); {
+        if (A[i] == 1) {
             printf ("%d is a prime number\n", i);
         }
     }
