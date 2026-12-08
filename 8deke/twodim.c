@@ -16,6 +16,12 @@ int main(void){
     print_transposed(A,10,6);//εκτυπωση ανάστροφο του πίνακα
     printf("\n");
     print_reverse(A,6,10);
+    printf("\n");
+     for (int i=0;i<6;i++){
+        for(int j=0;j<10;j++) {
+                 printf("%d ", A[i][j]);}
+     }
+    printf("\n");
     return 0;
 
 }
