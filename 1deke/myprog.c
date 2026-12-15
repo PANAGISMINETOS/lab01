@@ -3,11 +3,10 @@ void badf(int ,int,int ,int );
 void goodf(int ,int , int*, int*);
 
 int main(void) {
-    int x = 10 ,y =6;
+    int x = 10 ,y = 6;
     int sum = 0 , diff = 0;
     goodf(x , y , &sum ,&diff);
     printf("sum = %p,diff =%p\n", &sum , &diff);
-
     return 0;
 
 }
