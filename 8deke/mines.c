@@ -7,7 +7,7 @@ int main (void){
     scanf("%d" ,&N);
     scanf("%d" ,&M);
     //dinamikh desmeush
-    char *p = malloc(N * sizeof(char *));
+    char **p = malloc(N * sizeof(char *));
     if (p == NULL) {
         fprintf(stderr, "Failed to allocate rows\n");
         return 1;
